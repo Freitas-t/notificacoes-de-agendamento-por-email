@@ -6,7 +6,7 @@ function consultaBigQuery(codCriativo){
   const projectId = "NOME_DO_PROJETO"; //
   const query = ` 
     SELECT data_postagem_veiculacao
-    FROM \`tabela_das_informações`
+    FROM \`tabela_das_informações\`
     WHERE codigo_criativo = @codCriativo;
   `;
 
